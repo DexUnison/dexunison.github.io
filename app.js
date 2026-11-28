@@ -101,6 +101,29 @@ function registerUserVideo(video) {
 }
 userVideos.forEach(registerUserVideo);
 
+// Keep YouTube as the default, with an explicit GitHub-hosted fallback.
+const demoBackup = $("#demo-backup");
+demoBackup?.addEventListener("click", (event) => {
+  if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+  const player = $(".full-video iframe");
+  if (!player) return;
+  event.preventDefault();
+  const video = document.createElement("video");
+  video.id = "full-demo";
+  video.controls = true;
+  video.playsInline = true;
+  video.preload = "metadata";
+  video.tabIndex = 0;
+  video.poster = "assets/images/demo-opening.webp";
+  video.src = demoBackup.href;
+  video.setAttribute("aria-label", "DexUnison full project demonstration — GitHub backup");
+  player.replaceWith(video);
+  registerUserVideo(video);
+  demoBackup.hidden = true;
+  video.focus({ preventScroll: true });
+  video.play().catch(() => {}); // Native controls remain available if playback is blocked.
+});
+
 // Workspace carousel: native touch/trackpad scrolling, mouse dragging and arrows.
 const workspaceTrack = $("#workspace-track");
 const workspaceCards = $$(".workspace-card", workspaceTrack);
