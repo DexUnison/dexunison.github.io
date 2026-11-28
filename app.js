@@ -136,12 +136,6 @@ function updateWorkspacePosition() {
   const bounds = workspaceTrack.getBoundingClientRect();
   const videoBounds = $("video", workspaceCards[0]).getBoundingClientRect();
   $(".workspace-stage").style.setProperty("--workspace-arrow-y", `${videoBounds.top - bounds.top + videoBounds.height / 2}px`);
-  const shown = workspaceCards.map((card, index) => {
-    const rect = card.getBoundingClientRect();
-    const visible = Math.max(0, Math.min(rect.right, bounds.right) - Math.max(rect.left, bounds.left));
-    return visible / rect.width > .5 ? index + 1 : null;
-  }).filter(Boolean);
-  if (shown.length) $(".workspace-position").textContent = `${shown[0]}${shown.length > 1 ? `–${shown.at(-1)}` : ""} / 6 workspaces`;
   workspacePrev.disabled = workspaceTrack.scrollLeft <= 3;
   workspaceNext.disabled = workspaceTrack.scrollLeft >= workspaceTrack.scrollWidth - workspaceTrack.clientWidth - 3;
 }
