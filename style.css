@@ -99,16 +99,8 @@ tbody th{border-top:0;border-bottom:1px solid #e5eae8;color:var(--ink);font-size
 .workspace-dialog video{display:block;max-height:76vh}
 .workspace-dialog h3{margin:0;padding:16px 22px;font-size:18px}
 
-/* The cover starts playback while leaving the native controls accessible. */
-.full-video{position:relative}
-.full-video video{display:block}
-.demo-cover-play{position:absolute;inset:0 0 48px;display:block;width:100%;height:calc(100% - 48px);padding:0;border:0;background:transparent;cursor:pointer;color:#fff}
-.demo-cover-play[hidden]{display:none}
-.demo-play-icon{position:absolute;left:50%;top:min(calc(76% + 36px),calc(100% - 42px));transform:translate(-50%,-50%);display:grid;place-items:center;width:clamp(60px,6vw,80px);aspect-ratio:1;border:0;border-radius:50%;background:#fffffff5;color:#29465c;box-shadow:0 3px 18px #0003;transition:transform .18s,background .18s}
-.demo-play-icon svg{width:52%;height:52%;fill:currentColor}
-.demo-cover-play:hover .demo-play-icon,.demo-cover-play:focus-visible .demo-play-icon{background:#fff;transform:translate(-50%,-50%) scale(1.06)}
-.demo-cover-play:focus-visible{outline:3px solid #a8cbe4;outline-offset:-4px}
-
+/* Responsive YouTube embed; the thumbnail is managed on YouTube. */
+.full-video iframe{display:block;width:100%;height:auto;aspect-ratio:16/9;border:0}
 
 /* Emphasize the policy names within the full result description. */
 .category-findings p.finding-methods b{font-weight:650;color:var(--ink)}
