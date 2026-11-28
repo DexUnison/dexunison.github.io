@@ -101,25 +101,6 @@ function registerUserVideo(video) {
 }
 userVideos.forEach(registerUserVideo);
 
-// Click anywhere on the opening cover, or activate its play button with a keyboard.
-const fullDemo = $("#full-demo");
-const demoCoverPlay = $("#demo-cover-play");
-fullDemo.controls = true;
-demoCoverPlay.hidden = false;
-demoCoverPlay.addEventListener("click", () => {
-  fullDemo.play().catch(() => {
-    demoCoverPlay.hidden = true;
-    fullDemo.controls = true;
-    fullDemo.focus({ preventScroll: true });
-  });
-});
-fullDemo.addEventListener("play", () => {
-  const coverFocused = document.activeElement === demoCoverPlay;
-  demoCoverPlay.hidden = true;
-  fullDemo.controls = true;
-  if (coverFocused) fullDemo.focus({ preventScroll: true });
-});
-
 // Workspace carousel: native touch/trackpad scrolling, mouse dragging and arrows.
 const workspaceTrack = $("#workspace-track");
 const workspaceCards = $$(".workspace-card", workspaceTrack);
