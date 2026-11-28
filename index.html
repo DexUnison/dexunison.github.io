@@ -8,7 +8,7 @@
   <title>DexUnison — A Benchmark and Automated Data Engine for Dexterous Manipulation</title>
   <meta name="description" content="DexUnison is a simulation benchmark with 100 tabletop tasks and 9,000 demonstrations. DexFactory connects human interaction references, learned skills, and programmatic control.">
   <meta name="theme-color" content="#f9faf8"><meta property="og:title" content="DexUnison"><meta property="og:description" content="A Benchmark and Automated Data Engine for Dexterous Manipulation"><meta property="og:image" content="https://dexunison.github.io/assets/images/teaser.webp">
-  <link rel="icon" href="assets/images/favicon-porcelain-grip.png" type="image/png" sizes="64x64"><link rel="apple-touch-icon" href="assets/images/apple-touch-icon-porcelain-grip.png"><link rel="stylesheet" href="style.css?v=20261128-backup"><script src="app.js?v=20261128-backup" defer></script>
+  <link rel="icon" href="assets/images/favicon-porcelain-grip.png" type="image/png" sizes="64x64"><link rel="apple-touch-icon" href="assets/images/apple-touch-icon-porcelain-grip.png"><link rel="stylesheet" href="style.css?v=20261128-backup"><script src="app.js?v=20261128-clean-controls" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#overview">Skip to content</a>
@@ -26,7 +26,7 @@
     <figure><video muted loop playsinline preload="none" poster="assets/images/trigger.webp" data-autoplay data-src="assets/video/trigger.mp4" aria-label="Finger-controlled airgun trigger actuation"></video><figcaption>Fine-grained finger control</figcaption></figure>
     <figure><video muted loop playsinline preload="none" poster="assets/images/lens.webp" data-autoplay data-src="assets/video/lens.mp4" aria-label="Camera lens removal using two hands"></video><figcaption>Functional bimanual interactions</figcaption></figure>
   </div>
-  <div class="hero-bottom"><p>From fine-grained hand control to complete functional tasks.</p><button id="motion-toggle" class="text-button" aria-pressed="false"><span aria-hidden="true">Ⅱ</span> Pause previews</button></div>
+  <div class="hero-bottom"><p>From fine-grained hand control to complete functional tasks.</p></div>
   <div class="stats-strip"><div><strong>100</strong><span>Tabletop tasks</span></div><div><strong>9,000</strong><span>Demonstrations</span></div><div><strong>3</strong><span>Task categories</span></div></div>
 </section>
 
@@ -36,7 +36,7 @@
 </section>
 
 <section id="video" class="container video-section">
- <div class="section-heading compact"><div><p class="eyebrow">See it in action</p><h2>The benchmark and its data engine.</h2></div><span class="small-label">Full project video · 5:32</span></div>
+ <div class="section-heading compact"><div><p class="eyebrow">See it in action</p><h2>The benchmark and its data engine.</h2></div></div>
  <div class="full-video"><iframe id="full-demo" src="https://www.youtube-nocookie.com/embed/9Vz4Zoj8GPg?rel=0&amp;playsinline=1" title="DexUnison full project demonstration" width="1920" height="1080" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
  <a id="demo-backup" class="text-button" href="assets/video/demo.mp4" aria-controls="full-demo">Unable to play? Switch to GitHub video.</a>
 </section>
@@ -53,7 +53,6 @@
 <section class="section container" id="environments">
  <div class="section-heading"><div><p class="eyebrow">Beyond a single workspace</p><h2>Functional tasks across application settings.</h2></div><p>Different domains introduce different objects, mechanisms, and operational requirements.</p></div>
  <div class="workspace-carousel">
-  <div class="workspace-toolbar"><div class="workspace-controls"><button class="workspace-motion" type="button" aria-pressed="false"><span aria-hidden="true">Ⅱ</span> Pause videos</button></div></div>
   <div class="workspace-stage">
    <button class="workspace-arrow" id="workspace-prev" type="button" aria-label="Previous workspaces" aria-controls="workspace-track" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></button>
   <div id="workspace-track" class="workspace-track" tabindex="0" role="region" aria-label="Videos from six workspaces" aria-roledescription="carousel">
