@@ -44,11 +44,12 @@ const policies = [
 
 // Load and play ambient video only while visible, respecting reduced-motion preferences.
 const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+let previewsPaused = reducedMotion.matches;
 const visiblePreviews = new Set();
 const userVideos = new Set($$("video[controls]"));
 function previewsBlocked() {
   // Inline playback does not lock previews elsewhere on the page.
-  return reducedMotion.matches || document.hidden || !!$("dialog[open]");
+  return previewsPaused || document.hidden || !!$("dialog[open]");
 }
 function updatePreviews() {
   const blocked = previewsBlocked();
@@ -69,7 +70,25 @@ const previewObserver = new IntersectionObserver((entries) => {
 function observePreviews(root = document) {
   $$("video[data-autoplay]", root).forEach((video) => previewObserver.observe(video));
 }
-reducedMotion.addEventListener("change", updatePreviews);
+const motionToggle = $("#motion-toggle");
+function updateMotionLabel() {
+  if (!motionToggle) return;
+  motionToggle.setAttribute("aria-pressed", String(previewsPaused));
+  motionToggle.innerHTML = previewsPaused
+    ? '<span aria-hidden="true">▶</span> Play previews'
+    : '<span aria-hidden="true">Ⅱ</span> Pause previews';
+}
+motionToggle?.addEventListener("click", () => {
+  previewsPaused = !previewsPaused;
+  updateMotionLabel();
+  updatePreviews();
+});
+reducedMotion.addEventListener("change", () => {
+  previewsPaused = reducedMotion.matches;
+  updateMotionLabel();
+  updatePreviews();
+});
+updateMotionLabel();
 document.addEventListener("visibilitychange", updatePreviews);
 function registerUserVideo(video) {
   userVideos.add(video);
