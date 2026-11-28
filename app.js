@@ -42,14 +42,13 @@ const policies = [
   { name: "OpenWAM", successes: 45, sr: 15.00, coverage: 17, all: 12 },
 ];
 
-// Load and play ambient video only while it is visible. All motion has a pause control.
+// Load and play ambient video only while visible, respecting reduced-motion preferences.
 const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
-let previewsPaused = reducedMotion.matches;
 const visiblePreviews = new Set();
 const userVideos = new Set($$("video[controls]"));
 function previewsBlocked() {
   // Inline playback does not lock previews elsewhere on the page.
-  return previewsPaused || document.hidden || !!$("dialog[open]");
+  return reducedMotion.matches || document.hidden || !!$("dialog[open]");
 }
 function updatePreviews() {
   const blocked = previewsBlocked();
@@ -70,25 +69,7 @@ const previewObserver = new IntersectionObserver((entries) => {
 function observePreviews(root = document) {
   $$("video[data-autoplay]", root).forEach((video) => previewObserver.observe(video));
 }
-function updateMotionLabel() {
-  $("#motion-toggle").setAttribute("aria-pressed", String(previewsPaused));
-  $("#motion-toggle").innerHTML = previewsPaused
-    ? '<span aria-hidden="true">▶</span> Play previews'
-    : '<span aria-hidden="true">Ⅱ</span> Pause previews';
-  const workspaceToggle = $(".workspace-motion");
-  workspaceToggle.setAttribute("aria-pressed", String(previewsPaused));
-  workspaceToggle.innerHTML = previewsPaused
-    ? '<span aria-hidden="true">▶</span> Play videos'
-    : '<span aria-hidden="true">Ⅱ</span> Pause videos';
-}
-$$("#motion-toggle, .workspace-motion").forEach((button) => button.addEventListener("click", () => {
-  previewsPaused = !previewsPaused;
-  updateMotionLabel(); updatePreviews();
-}));
-reducedMotion.addEventListener("change", () => {
-  previewsPaused = reducedMotion.matches;
-  updateMotionLabel(); updatePreviews();
-});
+reducedMotion.addEventListener("change", updatePreviews);
 document.addEventListener("visibilitychange", updatePreviews);
 function registerUserVideo(video) {
   userVideos.add(video);
@@ -369,7 +350,6 @@ $("#copy-citation").addEventListener("click", async () => {
   }
 });
 
-updateMotionLabel();
 renderExamples();
 renderChart("sr");
 observePreviews();
