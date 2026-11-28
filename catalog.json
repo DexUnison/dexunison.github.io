@@ -1,0 +1,602 @@
+[
+  {
+    "id": "01",
+    "title": "Camera Lens Removal",
+    "instruction": "Lift the camera with both hands. Hold the body and press the lens-release button with the left hand while grasping the lens with the right. Rotate the body and lens relative to each other, pull them apart along the optical axis, and hold both steady.",
+    "image": "assets/images/task-001.webp"
+  },
+  {
+    "id": "02",
+    "title": "Rotary Machine Tending",
+    "instruction": "Place metal blanks on the rotating table with the left hand. After polishing, transfer the finished workpieces to the output bin with the right hand.",
+    "image": "assets/images/task-002.webp"
+  },
+  {
+    "id": "03",
+    "title": "Helmet Shell Brushing",
+    "instruction": "Hold the helmet steady with the left hand. Pick up the brush with the right hand and brush the outer shell back and forth.",
+    "image": "assets/images/task-003.webp"
+  },
+  {
+    "id": "04",
+    "title": "Valve Unit Transfer",
+    "instruction": "Grasp the valve unit's side handles with both hands. Lift it from the front pad, move it to the rear target pad, and set it down securely. Release both handles and withdraw both hands.",
+    "image": "assets/images/task-004.webp"
+  },
+  {
+    "id": "05",
+    "title": "Powered Screw Fastening",
+    "instruction": "Hold the wooden box lid down with the left hand. Pick up the electric screwdriver with the right hand and align it with the preinstalled screw. Press the trigger to tighten the screw and secure the lid, then release the trigger and lift the bit clear.",
+    "image": "assets/images/task-005.webp"
+  },
+  {
+    "id": "06",
+    "title": "Retail Scanning and Bagging",
+    "instruction": "Pick up the scanner with the left hand. Use the right hand to pick up the water bottle, orange juice, and biscuit box in sequence. Scan each item and place it in the paper bag, then return the scanner.",
+    "image": "assets/images/task-006.webp"
+  },
+  {
+    "id": "07",
+    "title": "Manual Ratchet Fastening",
+    "instruction": "Support the flange with the left hand. Pick up the manual ratchet with the right hand and fit its socket over the nut. Tighten the nut with repeated clockwise strokes and counterclockwise returns, then lift the socket clear.",
+    "image": "assets/images/task-007.webp"
+  },
+  {
+    "id": "08",
+    "title": "Flow Valve Turning",
+    "instruction": "Grasp the flow control station's horizontal handwheel with both hands. Turn it approximately half a revolution, alternating rotation and regrasping.",
+    "image": "assets/images/task-008.webp"
+  },
+  {
+    "id": "09",
+    "title": "Cola Retrieval from a Cabinet",
+    "instruction": "Open the cabinet door with the left hand and hold it open. Take the cola can with the right hand and place it on the tabletop to the front right of the cabinet.",
+    "image": "assets/images/task-009.webp"
+  },
+  {
+    "id": "10",
+    "title": "Spatula Scooping from a Pan",
+    "instruction": "Hold the frying pan steady with the left hand. Pick up the wooden spatula with the right hand, insert it into the pan, and lift it out in a scooping motion.",
+    "image": "assets/images/task-010.webp"
+  },
+  {
+    "id": "11",
+    "title": "Nut Threading in Midair",
+    "instruction": "Grasp the bolt with the left hand and the nut with the right. Lift and align them, then alternate regrasping and relative rotation to thread the nut through at least 8 full turns until it reaches the shoulder.",
+    "image": "assets/images/task-011.webp"
+  },
+  {
+    "id": "12",
+    "title": "Kettle-to-Tray Pouring",
+    "instruction": "Hold the receiving tray steady with the left hand. Pick up the kettle with the right hand and tilt it toward the tray in a pouring motion.",
+    "image": "assets/images/task-012.webp"
+  },
+  {
+    "id": "13",
+    "title": "Powered Ratchet Fastening",
+    "instruction": "Support the flange with the left hand. Pick up the powered ratchet with the right hand and fit its socket over the nut. Press the trigger to tighten the nut, then release the trigger and withdraw the tool.",
+    "image": "assets/images/task-013.webp"
+  },
+  {
+    "id": "14",
+    "title": "Soap Application on a Wooden Tray",
+    "instruction": "Hold the handled wooden tray steady with the left hand. Pick up the soap with the right hand and rub it over the tray.",
+    "image": "assets/images/task-014.webp"
+  },
+  {
+    "id": "15",
+    "title": "Plug Insertion in Midair",
+    "instruction": "Pick up the power strip with the left hand and the two-pin plug with the right. Align the plug with the designated socket. Move both hands toward each other to seat the plug, then hold the connection steady in midair for 1 second.",
+    "image": "assets/images/task-015.webp"
+  },
+  {
+    "id": "16",
+    "title": "Crate Pushing",
+    "instruction": "Place the backs of both hands against the crate's rear pads. Push with both hands together to move the crate straight across the target line, keeping it supported by the table.",
+    "image": "assets/images/task-016.webp"
+  },
+  {
+    "id": "17",
+    "title": "Toy Disassembly and Reassembly in Midair",
+    "instruction": "Grasp the base with the left hand and the head with the right. Lift the toy and separate the parts. Align and press them together in midair, then place the reassembled toy inside the target outline.",
+    "image": "assets/images/task-017.webp"
+  },
+  {
+    "id": "18",
+    "title": "Bowl Emptying",
+    "instruction": "Hold the black bowl steady with the left hand. Pick up the orange bowl with the right hand and tilt it toward the black bowl in an emptying motion.",
+    "image": "assets/images/task-018.webp"
+  },
+  {
+    "id": "19",
+    "title": "Milk Retrieval from a Drawer",
+    "instruction": "Pull the tabletop drawer open with one hand and release the handle. Retrieve the milk carton with the other hand, place it securely on the table, then release it and withdraw the hand.",
+    "image": "assets/images/task-019.webp"
+  },
+  {
+    "id": "20",
+    "title": "Pan Scraping with a Knife",
+    "instruction": "Hold the frying pan steady with the left hand. Pick up the knife with the right hand and scrape inside the pan.",
+    "image": "assets/images/task-020.webp"
+  },
+  {
+    "id": "21",
+    "title": "Mooncake Loading into Moving Gift Boxes",
+    "instruction": "Pick up a mooncake from the left supply bin with the left hand and place it in the moving gift box's left compartment. Use the right hand to transfer another mooncake from the right bin into the right compartment. Release each mooncake after placement and load two boxes in sequence.",
+    "image": "assets/images/task-021.webp"
+  },
+  {
+    "id": "22",
+    "title": "Knife Slicing on a Wooden Tray",
+    "instruction": "Hold the handled wooden tray steady with the left hand. Pick up the knife with the right hand and make slicing strokes on the tray.",
+    "image": "assets/images/task-022.webp"
+  },
+  {
+    "id": "23",
+    "title": "Pressure Valve Turning",
+    "instruction": "Turn the pressure regulation unit's upright handwheel clockwise as viewed from the robot. Use three turning strokes totaling approximately half a revolution. Alternate turning and regrasping between the hands, keeping the wheel steady with the other hand during each regrasp.",
+    "image": "assets/images/task-023.webp"
+  },
+  {
+    "id": "24",
+    "title": "Table-Supported Towel Folding",
+    "instruction": "Grasp the towel's two near corners with both hands. Fold the near half over the far half using the table for support, then release the towel and leave it flat.",
+    "image": "assets/images/task-024.webp"
+  },
+  {
+    "id": "25",
+    "title": "Toolbox Lid Brushing",
+    "instruction": "Hold the toolbox steady with the left hand. Pick up the brush with the right hand and brush the lid back and forth.",
+    "image": "assets/images/task-025.webp"
+  },
+  {
+    "id": "26",
+    "title": "Conveyor-Based Bottle Sorting",
+    "instruction": "Sort the bottles arriving on the conveyor in varying sequences and at varying intervals. Pick up blue bottles with the left hand and place them in the left basket. Pick up orange bottles with the right hand and place them in the right basket.",
+    "image": "assets/images/task-026.webp"
+  },
+  {
+    "id": "27",
+    "title": "Plate Scraping with a Knife",
+    "instruction": "Hold the round plate steady with the left hand. Pick up the knife with the right hand and scrape the plate surface.",
+    "image": "assets/images/task-027.webp"
+  },
+  {
+    "id": "28",
+    "title": "Desktop Debris Collection",
+    "instruction": "Pick up the dustpan with the left hand, move it to the center of the tabletop, and hold it steady. Pick up the brush with the right hand and sweep all the paper scraps into the dustpan.",
+    "image": "assets/images/task-028.webp"
+  },
+  {
+    "id": "29",
+    "title": "Chair Reorientation",
+    "instruction": "Grasp the seat edges of the chair lying on its side with both hands. Lift it clear of the table, rotate it upright, and place all four feet inside the target outline.",
+    "image": "assets/images/task-029.webp"
+  },
+  {
+    "id": "30",
+    "title": "Wooden Box Striking with a Mallet",
+    "instruction": "Brace the rectangular wooden box with the left hand. Pick up the mallet with the right hand and strike the box surface.",
+    "image": "assets/images/task-030.webp"
+  },
+  {
+    "id": "31",
+    "title": "Deep Tray Transport",
+    "instruction": "Grasp the deep tray from both sides with both hands. Lift and carry it while keeping the cup upright.",
+    "image": "assets/images/task-031.webp"
+  },
+  {
+    "id": "32",
+    "title": "Depositing with a Spatula",
+    "instruction": "Hold the perforated round plate steady with the left hand. Pick up the spatula with the right hand and move it toward the plate interior in a depositing motion.",
+    "image": "assets/images/task-032.webp"
+  },
+  {
+    "id": "33",
+    "title": "Pen Capping in Midair",
+    "instruction": "Pick up the pen body with the right hand and the cap with the left. Lift both parts, align their axes, and insert the pen tip 18 to 32 mm into the cap. Hold both parts steady for 2 seconds.",
+    "image": "assets/images/task-033.webp"
+  },
+  {
+    "id": "34",
+    "title": "Relief Inking with a Roller",
+    "instruction": "Hold the stone slab steady with all five fingers of the left hand. Pick up the inked roller with the right hand, roll it outward across the raised \"INK\" lettering, then lift it off the surface.",
+    "image": "assets/images/task-034.webp"
+  },
+  {
+    "id": "35",
+    "title": "Depositing with a Spoon",
+    "instruction": "Hold the frying pan steady with the left hand. Pick up the long-handled spoon with the right hand and move it into the pan in a depositing motion.",
+    "image": "assets/images/task-035.webp"
+  },
+  {
+    "id": "36",
+    "title": "Cable Drum Rolling",
+    "instruction": "Support one side of the cable drum with each hand and roll it forward with both hands together. Keep the axle horizontal, release the drum in the marked region, and let it come to rest.",
+    "image": "assets/images/task-036.webp"
+  },
+  {
+    "id": "37",
+    "title": "Conveyor Bottle Scanning",
+    "instruction": "Pick up the scanner with the left hand. Pick up 3 bottles from the conveyor one at a time with the right hand, scan each barcode, and place each bottle in the collection bin.",
+    "image": "assets/images/task-037.webp"
+  },
+  {
+    "id": "38",
+    "title": "Spatula Cutting",
+    "instruction": "Hold the perforated round plate steady with the left hand. Pick up the spatula with the right hand and make cutting motions inside the plate.",
+    "image": "assets/images/task-038.webp"
+  },
+  {
+    "id": "39",
+    "title": "Banana Cutting",
+    "instruction": "Hold the banana steady with the left hand and cut downward with the knife in the right hand.",
+    "image": "assets/images/task-039.webp"
+  },
+  {
+    "id": "40",
+    "title": "Cake Plating with Tongs",
+    "instruction": "Take a plate from the rack with the left hand and hold it level. Use the right-hand tongs to place the square cake on the plate, then return the tongs to the table.",
+    "image": "assets/images/task-040.webp"
+  },
+  {
+    "id": "41",
+    "title": "Rubik's Cube Solving",
+    "instruction": "Lift the lightly scrambled cube. Use both hands to turn its layers and adjust the grasp until the cube is solved and the layers align.",
+    "image": "assets/images/task-041.webp"
+  },
+  {
+    "id": "42",
+    "title": "Clockwork Toy Winding",
+    "instruction": "Grasp the clockwork bird with the left hand and its winding key with the right. Lift the toy off the table, turn the key and body half a revolution relative to each other, and hold both steady for 1 second.",
+    "image": "assets/images/task-042.webp"
+  },
+  {
+    "id": "43",
+    "title": "Spatula Scooping from a Plate",
+    "instruction": "Hold the round plate steady with the left hand. Pick up the broad wooden spatula with the right hand, move it into the plate interior, and lift it out in a scooping motion.",
+    "image": "assets/images/task-043.webp"
+  },
+  {
+    "id": "44",
+    "title": "Bottle Cap Unscrewing",
+    "instruction": "Hold the skincare bottle upright with the left hand. Unscrew the cap counterclockwise with the right hand, lift it at least 10 cm above the bottle, and hold it there for 1 second.",
+    "image": "assets/images/task-044.webp"
+  },
+  {
+    "id": "45",
+    "title": "Bowl Brushing with a Roller",
+    "instruction": "Hold the bowl steady with the left hand. Pick up the roller brush with the right hand and brush along the bowl surface.",
+    "image": "assets/images/task-045.webp"
+  },
+  {
+    "id": "46",
+    "title": "Long-Board Lifting",
+    "instruction": "Support one end of the long wooden board with each hand. Lift both ends together until the whole board clears the table, then hold it suspended.",
+    "image": "assets/images/task-046.webp"
+  },
+  {
+    "id": "47",
+    "title": "Pinwheel Rotation with a Hair Dryer",
+    "instruction": "Pick up the pinwheel with the left hand and the hair dryer with the right. Aim the hair dryer at the pinwheel and turn it on to spin the rotor.",
+    "image": "assets/images/task-047.webp"
+  },
+  {
+    "id": "48",
+    "title": "Matchbox Opening in Midair",
+    "instruction": "Lift the matchbox with both hands. Move the outer sleeve with the left hand while pushing the inner tray in the opposite direction with the right fingertips. Open the box without setting it down and hold both parts steady.",
+    "image": "assets/images/task-048.webp"
+  },
+  {
+    "id": "49",
+    "title": "Screwdriver Handover",
+    "instruction": "Pick up the screwdriver with the left hand and pass it to the right hand. Release the left-hand grasp once the right hand holds the screwdriver securely.",
+    "image": "assets/images/task-049.webp"
+  },
+  {
+    "id": "50",
+    "title": "Teapot Surface Brushing",
+    "instruction": "Hold the teapot steady with the left hand. Pick up the brush with the right hand and brush the teapot exterior back and forth.",
+    "image": "assets/images/task-050.webp"
+  },
+  {
+    "id": "51",
+    "title": "Panel Drilling",
+    "instruction": "Hold the plastic panel steady with the left hand. Pick up the drill with the right hand, align the bit with the mark, and drill through the panel. Withdraw the bit, then switch off the drill.",
+    "image": "assets/images/task-051.webp"
+  },
+  {
+    "id": "52",
+    "title": "Storage Box Interior Brushing",
+    "instruction": "Hold the open storage box steady with the left hand. Pick up the brush with the right hand and brush the box interior back and forth.",
+    "image": "assets/images/task-052.webp"
+  },
+  {
+    "id": "53",
+    "title": "Bucket Transport",
+    "instruction": "Grip opposite sides of the smooth sealed bucket with both hands and lift it using friction. Move it into the target ring and set it down upright and stable.",
+    "image": "assets/images/task-053.webp"
+  },
+  {
+    "id": "54",
+    "title": "Adhesive Bead Application",
+    "instruction": "Hold the plastic workpieces steady with the left hand. Pick up the hot glue gun with the right hand, press the trigger, and trace the seam to lay a continuous bead of glue. Release the trigger, then move the nozzle away.",
+    "image": "assets/images/task-054.webp"
+  },
+  {
+    "id": "55",
+    "title": "Bowl Scraping with a Knife",
+    "instruction": "Hold the bowl steady with the left hand. Pick up the knife with the right hand and scrape the bowl surface.",
+    "image": "assets/images/task-055.webp"
+  },
+  {
+    "id": "56",
+    "title": "Cooling Slot Cleaning with an Air Gun",
+    "instruction": "Hold the motor housing steady with the left hand. Pick up the air gun from its rest with the right hand, press the trigger, and sweep the nozzle along the cooling slots. Release the trigger, then move the nozzle away.",
+    "image": "assets/images/task-056.webp"
+  },
+  {
+    "id": "57",
+    "title": "Letter A Writing",
+    "instruction": "Hold the writing surface steady with the left hand. Pick up the pen from its rest with the right hand and write the uppercase letter A, lifting the pen between strokes.",
+    "image": "assets/images/task-057.webp"
+  },
+  {
+    "id": "58",
+    "title": "Plate Stirring with a Spatula",
+    "instruction": "Hold the square plate steady with the left hand. Pick up the spatula with the right hand and stir inside the plate.",
+    "image": "assets/images/task-058.webp"
+  },
+  {
+    "id": "59",
+    "title": "Produce Weighing and Bagging",
+    "instruction": "Use the right hand to pick up the cucumber, zucchini, and eggplant in sequence, placing and fully releasing each on the scale. Wait for a stable weight reading, then transfer the weighed item to the bag with the left hand.",
+    "image": "assets/images/task-059.webp"
+  },
+  {
+    "id": "60",
+    "title": "Long-Knife Slicing on a Plate",
+    "instruction": "Hold the square plate steady with the left hand. Pick up the long knife with the right hand and make downward slicing strokes on the plate.",
+    "image": "assets/images/task-060.webp"
+  },
+  {
+    "id": "61",
+    "title": "Box Transport with Recessed Handles",
+    "instruction": "Insert the fingers of both hands into the box's side openings and support their upper rims. Lift the box and place it on the target pad.",
+    "image": "assets/images/task-061.webp"
+  },
+  {
+    "id": "62",
+    "title": "Wooden Tray Brushing",
+    "instruction": "Hold the handled wooden tray steady with the left hand. Pick up the brush with the right hand and brush the tray surface back and forth.",
+    "image": "assets/images/task-062.webp"
+  },
+  {
+    "id": "63",
+    "title": "Cork Extraction with an Electric Corkscrew",
+    "instruction": "Hold the wine bottle upright with the left hand. Pick up the electric corkscrew with the right hand, align it with the bottle opening, and activate it to extract the cork. Lift the corkscrew and cork together.",
+    "image": "assets/images/task-063.webp"
+  },
+  {
+    "id": "64",
+    "title": "Knife Slicing in a Bowl",
+    "instruction": "Hold the bowl steady with the left hand. Pick up the table knife with the right hand and make downward slicing strokes inside the bowl.",
+    "image": "assets/images/task-064.webp"
+  },
+  {
+    "id": "65",
+    "title": "Stock Pot Transfer",
+    "instruction": "Grasp the stock pot's side handles with both hands. Move it from the blue pad to the green pad while keeping it level, then lower it gently and release both handles.",
+    "image": "assets/images/task-065.webp"
+  },
+  {
+    "id": "66",
+    "title": "Box Loading and Closure",
+    "instruction": "Grasp the wooden box handle with the left hand and open the lid. Pick up the apple with the right hand, place it inside, and withdraw the hand. Close the lid with the left hand, then release the handle and withdraw.",
+    "image": "assets/images/task-066.webp"
+  },
+  {
+    "id": "67",
+    "title": "Tire Placement over a Peg",
+    "instruction": "Lift the tire from opposite sides with both hands. Align its central hole with the peg and lower it onto the flange. Release the tire and leave it stable for 2 seconds.",
+    "image": "assets/images/task-067.webp"
+  },
+  {
+    "id": "68",
+    "title": "Storage Box Striking with a Hammer",
+    "instruction": "Brace the open storage box with the left hand. Pick up the hammer with the right hand and strike the box surface.",
+    "image": "assets/images/task-068.webp"
+  },
+  {
+    "id": "69",
+    "title": "Fruit Bowl Transfer",
+    "instruction": "Support opposite sides of the large bowl's rim with both hands. Move the bowl to the circular pad and set it down securely, keeping all fruit inside throughout the transfer.",
+    "image": "assets/images/task-069.webp"
+  },
+  {
+    "id": "70",
+    "title": "Bowl-to-Tray Pouring",
+    "instruction": "Hold the receiving tray steady with the left hand. Pick up the bowl with the right hand, move it above the tray, and tilt it in a pouring motion.",
+    "image": "assets/images/task-070.webp"
+  },
+  {
+    "id": "71",
+    "title": "Jar Opening, Loading, and Resealing",
+    "instruction": "Hold the jar steady with the left hand. Unscrew the lid in two strokes with the right hand and lift it clear. Keep holding the lid while the left hand picks up the ball and places it inside. Steady the jar again with the left hand and screw the lid back on with the right.",
+    "image": "assets/images/task-071.webp"
+  },
+  {
+    "id": "72",
+    "title": "Ball Handover in Midair",
+    "instruction": "Pick up the ball from the left cradle with the left hand. Pass it to the right hand in midair, then place it in the right cradle.",
+    "image": "assets/images/task-072.webp"
+  },
+  {
+    "id": "73",
+    "title": "Plate Scraping with a Slotted Spoon",
+    "instruction": "Pick up and support the perforated round plate with the left hand. Pick up the slotted spoon with the right hand and scrape the plate surface.",
+    "image": "assets/images/task-073.webp"
+  },
+  {
+    "id": "74",
+    "title": "Shoebox Packing",
+    "instruction": "Place both shoes on their sides in the shoebox, with their toes pointing in opposite directions and their uppers facing each other. Close the lid after placing both shoes.",
+    "image": "assets/images/task-074.webp"
+  },
+  {
+    "id": "75",
+    "title": "Screwdriver Turning on a Storage Box",
+    "instruction": "Support the storage box with the left hand. Pick up the screwdriver with the right hand and make turning motions on the box.",
+    "image": "assets/images/task-075.webp"
+  },
+  {
+    "id": "76",
+    "title": "Barbell Lifting",
+    "instruction": "Grasp the designated shaft regions with both hands. Lift both ends of the barbell together and hold it level off the table.",
+    "image": "assets/images/task-076.webp"
+  },
+  {
+    "id": "77",
+    "title": "Kettle Dusting",
+    "instruction": "Support the kettle with the left hand. Pick up the brush with the right hand and sweep it lightly over the kettle exterior.",
+    "image": "assets/images/task-077.webp"
+  },
+  {
+    "id": "78",
+    "title": "Tray Wiping with a Sponge Brush",
+    "instruction": "Lift the shallow tray with the left hand. Pick up the sponge brush with the right hand and turn its sponge face downward. Wipe back and forth across the marked area, then lift the brush clear.",
+    "image": "assets/images/task-078.webp"
+  },
+  {
+    "id": "79",
+    "title": "Wood Strip Crosscutting",
+    "instruction": "Hold the fixture base steady with the left hand. Pick up the hatchet with the right hand and cut across the clamped wooden strip to sever its end, then withdraw the tool.",
+    "image": "assets/images/task-079.webp"
+  },
+  {
+    "id": "80",
+    "title": "Spoon Cutting",
+    "instruction": "Hold the bowl steady with the left hand. Pick up the spoon with the right hand and make cutting motions inside the bowl.",
+    "image": "assets/images/task-080.webp"
+  },
+  {
+    "id": "81",
+    "title": "Infrared Temperature Measurement",
+    "instruction": "Lift and steady the pan containing the salmon with the left hand. Pick up the infrared thermometer with the right hand and aim at the center and edge of the fillet in sequence. Press the trigger at each location to measure the temperature, then move the thermometer away.",
+    "image": "assets/images/task-081.webp"
+  },
+  {
+    "id": "82",
+    "title": "Toy Car Wheel Brushing",
+    "instruction": "Hold the toy car wheel steady with the left hand. Pick up the brush with the right hand and brush the wheel back and forth.",
+    "image": "assets/images/task-082.webp"
+  },
+  {
+    "id": "83",
+    "title": "Cake Plating on a Divided Plate",
+    "instruction": "Take the four-compartment plate from the rack with the left hand and hold it level. Pick up the cake server with the right hand and place one strawberry cream cake in each compartment. Return the server to its stand.",
+    "image": "assets/images/task-083.webp"
+  },
+  {
+    "id": "84",
+    "title": "Ball Placement on a Stand",
+    "instruction": "Cradle the ball between both hands and place it on the ring stand. Release the ball and leave it stable.",
+    "image": "assets/images/task-084.webp"
+  },
+  {
+    "id": "85",
+    "title": "Pan Stirring with a Wooden Spatula",
+    "instruction": "Support the frying pan with the left hand. Pick up the wooden spatula with the right hand and stir inside the pan.",
+    "image": "assets/images/task-085.webp"
+  },
+  {
+    "id": "86",
+    "title": "Long-Box Lifting",
+    "instruction": "Grasp opposite ends of the long wooden box with both hands. Lift it clear of the table and hold it suspended.",
+    "image": "assets/images/task-086.webp"
+  },
+  {
+    "id": "87",
+    "title": "Drill Battery Release and Removal",
+    "instruction": "Hold the drill with the left hand and grasp the battery with the right. Press and hold the release button with the right thumb, pull the parts apart along the guide rails, and keep a secure hold on both.",
+    "image": "assets/images/task-087.webp"
+  },
+  {
+    "id": "88",
+    "title": "Box-to-Plate Pouring",
+    "instruction": "Hold the perforated round plate steady with the left hand. Pick up the rectangular wooden box with the right hand and tilt it toward the plate in a pouring motion.",
+    "image": "assets/images/task-088.webp"
+  },
+  {
+    "id": "89",
+    "title": "Shaft Handover and Placement",
+    "instruction": "Pick up the shaft from its supports with the left hand and pass it to the right hand. Place it in the target supports with the right hand.",
+    "image": "assets/images/task-089.webp"
+  },
+  {
+    "id": "90",
+    "title": "Kettle Brushing with a Roller",
+    "instruction": "Hold the kettle steady with the left hand. Pick up the roller brush with the right hand and brush along the kettle exterior.",
+    "image": "assets/images/task-090.webp"
+  },
+  {
+    "id": "91",
+    "title": "Bread Plating with Tongs",
+    "instruction": "Take a plate from the rack with the left hand and hold it level. Pick up the food tongs with the right hand and place three bread rolls on the plate one at a time, then return the tongs.",
+    "image": "assets/images/task-091.webp"
+  },
+  {
+    "id": "92",
+    "title": "Spring Clamp Placement",
+    "instruction": "Grasp one spring-clamp handle with each hand and lift the closed clamp. Squeeze the handles to open the jaws, turn the clamp toward the board, and place the board edge between the jaws. Release the handles to clamp the board.",
+    "image": "assets/images/task-092.webp"
+  },
+  {
+    "id": "93",
+    "title": "Bowl Dusting",
+    "instruction": "Support the bowl with the left hand. Pick up the brush with the right hand and sweep it lightly over the bowl surface.",
+    "image": "assets/images/task-093.webp"
+  },
+  {
+    "id": "94",
+    "title": "Stir Bar Insertion with Tweezers",
+    "instruction": "Take a test tube from the rack with the left hand and hold it upright. Use the right-hand tweezers to pick up the stir bar, align it with the tube opening, and release it into the tube.",
+    "image": "assets/images/task-094.webp"
+  },
+  {
+    "id": "95",
+    "title": "Nail Driving for Lid Fastening",
+    "instruction": "Hold the wooden box steady with the left hand. Pick up the hammer with the right hand and drive the nail into the lid.",
+    "image": "assets/images/task-095.webp"
+  },
+  {
+    "id": "96",
+    "title": "Conveyor Loading and Lid Placement",
+    "instruction": "Place each cylindrical product in a moving container with the left hand. Grasp the matching lid by its transverse handle with the right hand, seat it on the rim, and release it.",
+    "image": "assets/images/task-096.webp"
+  },
+  {
+    "id": "97",
+    "title": "Pump Valve Assembly",
+    "instruction": "Hold the valve body steady with the left hand. Insert the valve core with the right hand, then align and push in the end cap. Release the parts and leave the assembly stable.",
+    "image": "assets/images/task-097.webp"
+  },
+  {
+    "id": "98",
+    "title": "Metered Liquid Transfer",
+    "instruction": "Take the third test tube from the five-tube rack with the left hand. Pick up the spring dropper with the right hand, draw liquid from the beaker, and dispense 15 microliters into the tube.",
+    "image": "assets/images/task-098.webp"
+  },
+  {
+    "id": "99",
+    "title": "Pen Spinning",
+    "instruction": "Pick up one pen with each hand and adjust the grips. Spin each pen continuously for at least two full revolutions, keeping both pens in hand.",
+    "image": "assets/images/task-099.webp"
+  },
+  {
+    "id": "100",
+    "title": "Keyboard Vacuum Cleaning",
+    "instruction": "Hold the keyboard steady with the left hand. Pick up the mini vacuum with the right hand, press the trigger, and move the inlet over the debris. Release the trigger and lift the vacuum away after cleaning.",
+    "image": "assets/images/task-100.webp"
+  }
+]
